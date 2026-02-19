@@ -1,0 +1,38 @@
+============================================================
+KrishiCopilot – Weekly Action Plan
+============================================================
+Location: Warangal, Telangana
+Crop: cotton | Stage: flowering | Soil: black | Water: medium
+
+--- 7-Day Weather ---
+  2026-02-18: 22.0–29.6°C, Hum 59.7%, Rain 0.3 mm, Partly cloudy
+  2026-02-19: 26.1–34.9°C, Hum 65.2%, Rain 24.1 mm, Rain
+  2026-02-20: 17.7–28.0°C, Hum 41.4%, Rain 1.5 mm, Rain
+  2026-02-21: 16.3–28.0°C, Hum 54.7%, Rain 0.7 mm, Rain
+  2026-02-22: 17.5–28.0°C, Hum 88.4%, Rain 0.0 mm, Partly cloudy
+  2026-02-23: 21.6–28.0°C, Hum 64.2%, Rain 0.0 mm, Partly cloudy
+  2026-02-24: 15.9–28.0°C, Hum 42.0%, Rain 4.8 mm, Rain
+
+--- Irrigation Schedule ---
+  2026-02-18: Light (rain 0.3 mm) → 4319 L/acre. Light irrigation recommended.
+  2026-02-19: SKIP (rain 24.1 mm) → 0 L/acre. Rain predicted; skip irrigation.
+  2026-02-20: Light (rain 1.5 mm) → 4319 L/acre. Light irrigation recommended.
+  2026-02-21: Light (rain 0.7 mm) → 4319 L/acre. Light irrigation recommended.
+  2026-02-22: Light (rain 0.0 mm) → 4319 L/acre. Light irrigation recommended.
+  2026-02-23: Light (rain 0.0 mm) → 4319 L/acre. Light irrigation recommended.
+  2026-02-24: Light (rain 4.8 mm) → 4319 L/acre. Light irrigation recommended.
+
+--- Fertilizer ---
+Reduce N; increase P and K. Foliar spray of micronutrients (Zn, B) if deficient.
+Cotton: Bt cotton needs balanced K at flowering. Watch for Mg in black soil.
+
+--- Pest Advisory ---
+  Risk: MEDIUM
+  Moderate pest risk. Timely scouting and threshold-based sprays recommended.
+  Likely pests: bollworm, aphids, whitefly, spodoptera
+  Steps: Scout every 3–4 days; use yellow sticky traps for sucking pests; apply biopesticides at ETL; keep buffer strips.
+
+--- Expected Yield ---
+  23.1–31.2 quintals/acre (expected range)
+
+============================================================
